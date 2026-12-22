@@ -1,0 +1,14 @@
+node_modules/
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+scripts/lab/node_modules/
+scripts/lab/data/
+scripts/lab/neg/
+scripts/lab/emb/
+scripts/lab/out/
+scripts/lab/reports/
+scripts/lab/hf-cache/
+scripts/lab/*.jpg
+scripts/lab/top-*.json

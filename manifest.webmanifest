@@ -1,0 +1,19 @@
+{
+  "name": "뭐라개? · Dog Says",
+  "short_name": "뭐라개?",
+  "description": "강아지 사진 한 장으로 표정과 몸짓을 읽어 무슨 말을 하려는지 알려 줍니다. 사진은 기기 밖으로 나가지 않습니다. Read what your dog is saying from one photo. The photo never leaves your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6ea",
+  "theme_color": "#fff6ea",
+  "lang": "ko",
+  "categories": ["lifestyle", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "dog-says",
+  "version": "0.1.0",
+  "description": "Take a photo of your dog and read what it is trying to say. Runs on the phone itself: the photo never leaves the device. Korean and English.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check:browser": "node scripts/browser-check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dog",
+    "dog-body-language",
+    "pets",
+    "on-device-ml",
+    "onnxruntime-web",
+    "clip",
+    "pwa",
+    "offline",
+    "privacy",
+    "vanilla-js",
+    "korean"
+  ]
+}

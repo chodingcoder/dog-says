@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Nothing on this page may talk to another site. The browser enforces it:
+       scripts, styles and network requests are allowed from this address only. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>뭐라개? — 강아지가 하려는 말 읽기</title>
+  <meta name="description" content="강아지 사진을 찍으면 표정과 몸짓을 읽어 무슨 말을 하려는지 알려 줍니다. 사진은 이 기기 밖으로 나가지 않습니다.">
+  <meta name="theme-color" content="#FFF6EA">
+  <meta property="og:title" content="뭐라개? — 강아지가 하려는 말 읽기">
+  <meta property="og:description" content="강아지 사진 한 장으로 표정과 몸짓을 읽습니다. 사진은 기기 밖으로 나가지 않습니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="docs/hero.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-t="skip">본문으로 건너뛰기</a>
+
+  <header class="top">
+    <button class="brand" id="home-link" type="button" aria-label="뭐라개? 처음으로">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="icons/sprite.svg#dog"></use></svg>
+      <span class="brand-name" data-t="name">뭐라개?</span>
+    </button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="ko" lang="ko">한국어</button>
+      <button type="button" class="lang-btn" data-lang="en" lang="en">English</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. take or pick a photo -->
+    <section class="screen" id="screen-home" aria-labelledby="home-title">
+      <h1 id="home-title" class="title" data-t="homeTitle">강아지가 지금 뭐라고 하는 걸까요?</h1>
+      <p class="lead" data-t="homeLead">사진 한 장을 찍으면 입·눈·몸짓을 읽어서 강아지가 하려는 말을 알려 드려요.</p>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 320 200"><use href="icons/sprite.svg#hero"></use></svg>
+      </div>
+
+      <div class="actions">
+        <label class="btn btn-primary" for="file-camera">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="icons/sprite.svg#camera"></use></svg>
+          <span data-t="takePhoto">사진 찍기</span>
+        </label>
+        <input class="visually-hidden" id="file-camera" type="file" accept="image/*" capture="environment">
+        <label class="btn btn-secondary" for="file-pick">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="icons/sprite.svg#image"></use></svg>
+          <span data-t="pickPhoto">사진 고르기</span>
+        </label>
+        <input class="visually-hidden" id="file-pick" type="file" accept="image/*">
+      </div>
+
+      <p class="privacy" id="privacy-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="icons/sprite.svg#lock"></use></svg>
+        <span data-t="privacy">사진은 이 기기 밖으로 나가지 않아요. 읽기는 전부 이 기기 안에서 해요.</span>
+      </p>
+
+      <div class="model" id="model-status" role="status" aria-live="polite">
+        <div class="model-row">
+          <span id="model-text" data-t="modelIdle">읽기 도구를 준비하고 있어요…</span>
+          <span id="model-size" class="muted"></span>
+        </div>
+        <div class="bar" aria-hidden="true"><span id="model-bar"></span></div>
+      </div>
+
+      <div class="samples">
+        <p class="samples-title" data-t="samplesTitle">지금 사진이 없나요? 이 사진으로 먼저 해 보세요.</p>
+        <div class="samples-row" id="samples">
+          <button class="sample" type="button" data-sample="yawn">
+            <img src="samples/yawn.jpg" alt="" width="96" height="96" loading="lazy">
+            <span data-t="sampleYawn">하품</span>
+          </button>
+          <button class="sample" type="button" data-sample="ball">
+            <img src="samples/ball.jpg" alt="" width="96" height="96" loading="lazy">
+            <span data-t="sampleBall">공</span>
+          </button>
+          <button class="sample" type="button" data-sample="belly-up">
+            <img src="samples/belly-up.jpg" alt="" width="96" height="96" loading="lazy">
+            <span data-t="sampleBelly">발라당</span>
+          </button>
+        </div>
+      </div>
+
+      <ol class="how">
+        <li><b data-t="how1b">찍기</b> <span data-t="how1">얼굴과 몸이 함께 나오면 가장 좋아요.</span></li>
+        <li><b data-t="how2b">상황 고르기</b> <span data-t="how2">같은 표정도 상황에 따라 뜻이 달라요.</span></li>
+        <li><b data-t="how3b">읽기</b> <span data-t="how3">무엇을 보고 그렇게 읽었는지도 함께 알려 드려요.</span></li>
+      </ol>
+    </section>
+
+    <!-- 2. what is going on? -->
+    <section class="screen" id="screen-context" hidden aria-labelledby="context-title">
+      <div class="photo-wrap">
+        <img id="photo" class="photo" alt="">
+        <div class="reading-badge" id="reading-badge" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="reading-text" data-t="reading">사진을 읽는 중…</span>
+        </div>
+      </div>
+      <h2 id="context-title" class="title-2" data-t="contextTitle">지금 어떤 상황인가요?</h2>
+      <p class="hint" data-t="contextHint">하나만 눌러 주세요. 같은 하품도 소파 위와 병원에서는 뜻이 달라요.</p>
+      <div class="chips" id="context-chips" role="group" aria-labelledby="context-title"></div>
+      <button type="button" class="btn btn-ghost" id="context-skip" data-t="contextSkip">모르겠어요 · 건너뛰기</button>
+    </section>
+
+    <!-- 3. the reading -->
+    <section class="screen" id="screen-result" hidden aria-labelledby="result-line">
+      <div class="say">
+        <img id="result-photo" class="say-photo" alt="">
+        <div class="bubble">
+          <p id="result-line" class="bubble-line" tabindex="-1"></p>
+        </div>
+      </div>
+
+      <div class="mood">
+        <span class="mood-chip" id="result-state"></span>
+        <span class="conf" id="result-conf"></span>
+        <button type="button" class="link" id="change-context"></button>
+      </div>
+      <p class="why" id="result-why"></p>
+
+      <div id="result-cautions"></div>
+
+      <section class="card" id="card-evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title" class="card-title" data-t="evidenceTitle">이렇게 읽었어요</h2>
+        <ul class="clues" id="result-evidence"></ul>
+        <div id="result-together-wrap" hidden>
+          <h3 class="card-sub" data-t="togetherTitle">함께 보면</h3>
+          <ul class="plain" id="result-together"></ul>
+        </div>
+        <div id="result-contrary-wrap" hidden>
+          <h3 class="card-sub" id="contrary-title" data-t="contraryTitle">다르게 읽히는 신호</h3>
+          <ul class="clues clues-quiet" id="result-contrary"></ul>
+        </div>
+        <ul class="plain notes" id="result-notes"></ul>
+      </section>
+
+      <section class="card card-alt" id="card-alt" hidden aria-labelledby="alt-title">
+        <h2 id="alt-title" class="card-title" data-t="altTitle">또는 이런 마음일 수도 있어요</h2>
+        <p class="alt-state" id="alt-state"></p>
+        <p class="alt-line" id="alt-line"></p>
+      </section>
+
+      <section class="card" aria-labelledby="tips-title">
+        <h2 id="tips-title" class="card-title" data-t="tipsTitle">이렇게 해 주세요</h2>
+        <ul class="tips" id="result-tips"></ul>
+      </section>
+
+      <section class="card card-ask" id="card-ask" aria-labelledby="ask-title">
+        <h2 id="ask-title" class="card-title" data-t="askTitle">더 정확하게 읽기</h2>
+        <p class="hint" data-t="askHint">사진으로는 알기 어려운 것들이에요. 본 대로 눌러 주면 바로 다시 읽어요.</p>
+        <div id="ask-groups"></div>
+      </section>
+
+      <p class="wrong" id="wrong-note" data-t="wrong">틀릴 수 있어요. 사진 한 장으로 읽은 추측이에요.</p>
+
+      <div class="actions actions-row">
+        <label class="btn btn-primary" for="file-camera">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="icons/sprite.svg#camera"></use></svg>
+          <span data-t="again">새 사진</span>
+        </label>
+        <button type="button" class="btn btn-secondary" id="back-home" data-t="backHome">처음으로</button>
+      </div>
+    </section>
+
+    <!-- no dog in the photo -->
+    <section class="screen" id="screen-nodog" hidden aria-labelledby="nodog-title">
+      <img id="nodog-photo" class="photo" alt="">
+      <h2 id="nodog-title" class="title-2" tabindex="-1"></h2>
+      <p class="hint" id="nodog-hint"></p>
+      <div class="actions">
+        <label class="btn btn-primary" for="file-camera">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="icons/sprite.svg#camera"></use></svg>
+          <span data-t="again">새 사진</span>
+        </label>
+        <button type="button" class="btn btn-secondary" id="nodog-anyway" data-t="readAnyway">그래도 읽어 보기</button>
+      </div>
+    </section>
+
+    <!-- the reader could not start -->
+    <section class="screen" id="screen-error" hidden aria-labelledby="error-title">
+      <h2 id="error-title" class="title-2" tabindex="-1" data-t="errorTitle">읽기 도구를 켜지 못했어요</h2>
+      <p class="hint" id="error-text"></p>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="error-retry" data-t="retry">다시 해 보기</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-t="footNote">수의사나 훈련사의 진단을 대신하지 않아요.</p>
+    <p class="muted"><span data-t="footMade">기기 안에서만 도는 열린 소스 앱</span> · <span id="version"></span></p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

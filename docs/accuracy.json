@@ -1,0 +1,406 @@
+{
+ "model": "ship",
+ "heldOut": 9,
+ "photos": 3583,
+ "nonDogPhotos": 396,
+ "rules": {
+  "minPrecision": 0.8,
+  "minFired": 6,
+  "minRecall": 0.2,
+  "minAuc": 0.85
+ },
+ "shipped": {
+  "yawn": {
+   "positives": 65,
+   "compared": 3583,
+   "auc": 0.9103,
+   "zeroShotAuc": 0.9122,
+   "trained": true,
+   "threshold": 1.534,
+   "sure": 2.497,
+   "fired": 32,
+   "hits": 24,
+   "precision": 0.75,
+   "recall": 0.369,
+   "reviewed": "Looked at the 32 highest-scoring photos: 24 carry the label; of the 8 that do not, 2 clearly show a yawn, 1 probably does, and 5 show something else (panting, howling, bared teeth, a laughing person). So about 8 in 10 are right."
+  },
+  "tongue_out": {
+   "positives": 339,
+   "compared": 1430,
+   "auc": 0.9645,
+   "zeroShotAuc": 0.9359,
+   "trained": true,
+   "targetPrecision": 0.9,
+   "threshold": 0.574,
+   "sure": 2.09,
+   "fired": 321,
+   "hits": 289,
+   "precision": 0.9,
+   "recall": 0.853
+  },
+  "lip_lick": {
+   "positives": 23,
+   "compared": 3086,
+   "auc": 0.9043,
+   "zeroShotAuc": 0.7804,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.114,
+   "sure": 1.808,
+   "fired": 7,
+   "hits": 6,
+   "precision": 0.857,
+   "recall": 0.261
+  },
+  "teeth": {
+   "positives": 41,
+   "compared": 3252,
+   "auc": 0.9185,
+   "zeroShotAuc": 0.8475,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 2.058,
+   "sure": 3.078,
+   "fired": 11,
+   "hits": 9,
+   "precision": 0.818,
+   "recall": 0.22
+  },
+  "eyes_closed": {
+   "positives": 146,
+   "compared": 3178,
+   "auc": 0.991,
+   "zeroShotAuc": 0.9791,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 0.914,
+   "sure": 2.271,
+   "fired": 148,
+   "hits": 119,
+   "precision": 0.804,
+   "recall": 0.815
+  },
+  "look_at_you": {
+   "positives": 297,
+   "compared": 2266,
+   "auc": 0.9019,
+   "zeroShotAuc": 0.7459,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.152,
+   "sure": 1.819,
+   "fired": 133,
+   "hits": 107,
+   "precision": 0.805,
+   "recall": 0.36
+  },
+  "belly_up": {
+   "positives": 88,
+   "compared": 3423,
+   "auc": 0.9774,
+   "zeroShotAuc": 0.9359,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.744,
+   "sure": 2.357,
+   "fired": 40,
+   "hits": 32,
+   "precision": 0.8,
+   "recall": 0.364
+  },
+  "curled": {
+   "positives": 71,
+   "compared": 3450,
+   "auc": 0.9834,
+   "zeroShotAuc": 0.9785,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.858,
+   "sure": 2.952,
+   "fired": 37,
+   "hits": 30,
+   "precision": 0.811,
+   "recall": 0.423
+  },
+  "chin_down": {
+   "positives": 117,
+   "compared": 3286,
+   "auc": 0.9699,
+   "zeroShotAuc": 0.9466,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.533,
+   "sure": 2.232,
+   "fired": 70,
+   "hits": 56,
+   "precision": 0.8,
+   "recall": 0.479
+  },
+  "side_lying": {
+   "positives": 99,
+   "compared": 3361,
+   "auc": 0.9709,
+   "zeroShotAuc": 0.9427,
+   "trained": true,
+   "threshold": 1.825,
+   "sure": 2.55,
+   "fired": 48,
+   "hits": 30,
+   "precision": 0.625,
+   "recall": 0.303,
+   "reviewed": "Looked at the 48 highest-scoring photos: 30 carry the label; of the 18 that do not, 9 clearly show a dog lying on its side, 8 a dog curled up or lying flat, 1 neither. So about 8 in 10 are right and nearly all are a dog lying down to rest."
+  },
+  "sitting": {
+   "positives": 209,
+   "compared": 2102,
+   "auc": 0.9127,
+   "zeroShotAuc": 0.8053,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.081,
+   "sure": 1.535,
+   "fired": 92,
+   "hits": 74,
+   "precision": 0.804,
+   "recall": 0.354
+  },
+  "standing": {
+   "positives": 185,
+   "compared": 1550,
+   "auc": 0.9616,
+   "zeroShotAuc": 0.8944,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 0.77,
+   "sure": 2.146,
+   "fired": 173,
+   "hits": 139,
+   "precision": 0.803,
+   "recall": 0.751
+  },
+  "running": {
+   "positives": 173,
+   "compared": 3182,
+   "auc": 0.9855,
+   "zeroShotAuc": 0.9704,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.256,
+   "sure": 2.682,
+   "fired": 147,
+   "hits": 118,
+   "precision": 0.803,
+   "recall": 0.682
+  },
+  "jumping": {
+   "positives": 123,
+   "compared": 2968,
+   "auc": 0.9747,
+   "zeroShotAuc": 0.9688,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.694,
+   "sure": 3.053,
+   "fired": 90,
+   "hits": 72,
+   "precision": 0.8,
+   "recall": 0.585
+  },
+  "hind_legs": {
+   "positives": 245,
+   "compared": 3352,
+   "auc": 0.9115,
+   "zeroShotAuc": 0.7697,
+   "trained": true,
+   "threshold": 1.54,
+   "sure": 1.94,
+   "fired": 48,
+   "hits": 38,
+   "precision": 0.792,
+   "recall": 0.155,
+   "reviewed": "Looked at the 48 highest-scoring photos: 38 carry the label and 3 more clearly show a dog up on its hind legs; the rest are drawings or photos too unclear to call. Many of the labelled photos are one series of the same dog, so expect this one to miss more often than the numbers say."
+  },
+  "toy": {
+   "positives": 212,
+   "compared": 3170,
+   "auc": 0.9365,
+   "zeroShotAuc": 0.9009,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 0.904,
+   "sure": 2.274,
+   "fired": 160,
+   "hits": 128,
+   "precision": 0.8,
+   "recall": 0.604
+  },
+  "eating": {
+   "positives": 92,
+   "compared": 3482,
+   "auc": 0.9654,
+   "zeroShotAuc": 0.917,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.521,
+   "sure": 2.581,
+   "fired": 40,
+   "hits": 32,
+   "precision": 0.8,
+   "recall": 0.348
+  },
+  "held": {
+   "positives": 74,
+   "compared": 3381,
+   "auc": 0.9875,
+   "zeroShotAuc": 0.9683,
+   "trained": true,
+   "targetPrecision": 0.8,
+   "threshold": 1.921,
+   "sure": 2.672,
+   "fired": 45,
+   "hits": 36,
+   "precision": 0.8,
+   "recall": 0.486
+  }
+ },
+ "notShipped": {
+  "bark": {
+   "positives": 107,
+   "compared": 3470,
+   "auc": 0.9222,
+   "zeroShotAuc": 0.8035,
+   "trained": true,
+   "reason": "Looked at the photos it scores highest: it had learned \"a dog far away in a street\", not barking, because most photos in the category come from one series. A still photo rarely shows a bark anyway; the app asks the owner about sound instead."
+  },
+  "side_eye": {
+   "positives": 17,
+   "compared": 3462,
+   "auc": 0.8638,
+   "zeroShotAuc": 0.8297,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "look_up": {
+   "positives": 186,
+   "compared": 2927,
+   "auc": 0.8621,
+   "zeroShotAuc": 0.6693,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0.086
+  },
+  "head_tilt": {
+   "positives": 33,
+   "compared": 3535,
+   "auc": 0.8514,
+   "zeroShotAuc": 0.5612,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "play_bow": {
+   "positives": 16,
+   "compared": 3471,
+   "auc": 0.7383,
+   "zeroShotAuc": 0.6295,
+   "trained": true,
+   "reason": "ranks labelled photos above others only 74% of the time"
+  },
+  "sphinx": {
+   "positives": 55,
+   "compared": 2459,
+   "auc": 0.9356,
+   "zeroShotAuc": 0.7093,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "paw_up": {
+   "positives": 20,
+   "compared": 3528,
+   "auc": 0.9417,
+   "zeroShotAuc": 0.9279,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "crouch": {
+   "positives": 27,
+   "compared": 3526,
+   "auc": 0.9082,
+   "zeroShotAuc": 0.7982,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "stretch": {
+   "positives": 17,
+   "compared": 3503,
+   "auc": 0.9138,
+   "zeroShotAuc": 0.908,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0
+  },
+  "clothes": {
+   "positives": 95,
+   "compared": 3583,
+   "auc": 0.973,
+   "zeroShotAuc": 0.9472,
+   "trained": true,
+   "reason": "cannot reach 80% precision while still catching 20% of the labelled photos",
+   "bestRecall": 0.179
+  }
+ },
+ "gates": {
+  "dog": {
+   "positives": 3583,
+   "compared": 3979,
+   "auc": 0.9888,
+   "threshold": -1.388,
+   "positivesPassed": 0.985,
+   "othersStopped": 0.712
+  },
+  "cat": {
+   "positives": 69,
+   "compared": 3979,
+   "auc": 0.9964,
+   "threshold": 1.335,
+   "positivesPassed": 0.826,
+   "othersStopped": 0.998
+  },
+  "together": {
+   "dogPhotos": 3583,
+   "dogPhotosAccepted": 3527,
+   "otherPhotos": 396,
+   "otherPhotosTurnedAway": 307,
+   "byGroup": {
+    "scene": {
+     "photos": 56,
+     "turnedAway": 56
+    },
+    "cat": {
+     "photos": 69,
+     "turnedAway": 65
+    },
+    "person": {
+     "photos": 95,
+     "turnedAway": 83
+    },
+    "animal": {
+     "photos": 124,
+     "turnedAway": 60
+    },
+    "thing": {
+     "photos": 26,
+     "turnedAway": 24
+    },
+    "toy": {
+     "photos": 26,
+     "turnedAway": 19
+    }
+   }
+  }
+ }
+}

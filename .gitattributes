@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.wasm binary
+*.part1 binary
+*.part2 binary
+*.part3 binary
+*.part4 binary
+*.part5 binary

@@ -1,0 +1,11 @@
+{
+  "name": "dog-says-lab",
+  "private": true,
+  "type": "module",
+  "description": "Scripts that collect the photos, fingerprint them and fit the signal heads. Not needed to run or test the app.",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "onnxruntime-web": "1.31.1",
+    "sharp": "0.35.6"
+  }
+}

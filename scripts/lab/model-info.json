@@ -1,0 +1,26 @@
+{
+ "bytes": 89117001,
+ "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+ "parts": [
+  {
+   "file": "vision-q8.onnx.part1",
+   "bytes": 20971520
+  },
+  {
+   "file": "vision-q8.onnx.part2",
+   "bytes": 20971520
+  },
+  {
+   "file": "vision-q8.onnx.part3",
+   "bytes": 20971520
+  },
+  {
+   "file": "vision-q8.onnx.part4",
+   "bytes": 20971520
+  },
+  {
+   "file": "vision-q8.onnx.part5",
+   "bytes": 5230921
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "signals": {
+  "tongue_out": {
+   "minPrecision": 0.9
+  },
+  "yawn": {
+   "top": 32,
+   "reviewed": "Looked at the 32 highest-scoring photos: 24 carry the label; of the 8 that do not, 2 clearly show a yawn, 1 probably does, and 5 show something else (panting, howling, bared teeth, a laughing person). So about 8 in 10 are right."
+  },
+  "side_lying": {
+   "top": 48,
+   "reviewed": "Looked at the 48 highest-scoring photos: 30 carry the label; of the 18 that do not, 9 clearly show a dog lying on its side, 8 a dog curled up or lying flat, 1 neither. So about 8 in 10 are right and nearly all are a dog lying down to rest."
+  },
+  "hind_legs": {
+   "top": 48,
+   "reviewed": "Looked at the 48 highest-scoring photos: 38 carry the label and 3 more clearly show a dog up on its hind legs; the rest are drawings or photos too unclear to call. Many of the labelled photos are one series of the same dog, so expect this one to miss more often than the numbers say."
+  },
+  "bark": {
+   "skip": "Looked at the photos it scores highest: it had learned \"a dog far away in a street\", not barking, because most photos in the category come from one series. A still photo rarely shows a bark anyway; the app asks the owner about sound instead."
+  }
+ }
+}

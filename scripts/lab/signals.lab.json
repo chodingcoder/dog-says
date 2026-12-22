@@ -1,0 +1,684 @@
+{
+ "yawn": {
+  "cats": [
+   "Yawning dogs"
+  ],
+  "pos": [
+   "a photo of a dog yawning",
+   "a dog yawning with its mouth wide open",
+   "a yawning dog"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with its mouth closed",
+   "a dog panting with its tongue out",
+   "a dog barking"
+  ]
+ },
+ "tongue_out": {
+  "cats": [
+   "Dogs sticking out the tongue",
+   "Dogs panting"
+  ],
+  "pos": [
+   "a photo of a dog with its tongue out",
+   "a dog panting with its tongue hanging out",
+   "a happy dog with an open mouth and tongue out"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with its mouth closed",
+   "a sleeping dog"
+  ],
+  "ignore": [
+   "Happy-looking dogs",
+   "Running dogs",
+   "Playing dogs",
+   "Dogs fetching",
+   "Dogs licking lips",
+   "Dogs licking people",
+   "Yawning dogs",
+   "Jumping dogs",
+   "Dogs with balls",
+   "Dogs pulling on leash",
+   "Dogs waiting",
+   "Attentive dogs",
+   "Dogs looking at viewer",
+   "Sitting dogs",
+   "Standing dogs",
+   "Dogs looking up",
+   "Dogs tilting head",
+   "Dogs wearing clothes",
+   "Calming signals (dog behavior)",
+   "Dogs wagging tail",
+   "Dogs standing on rear legs",
+   "Begging dogs",
+   "Dogs sitting pretty",
+   "Dogs jumping up on people",
+   "Dog handshakes",
+   "Sphinxing dogs",
+   "Dogs looking back"
+  ]
+ },
+ "lip_lick": {
+  "cats": [
+   "Dogs licking lips"
+  ],
+  "pos": [
+   "a photo of a dog licking its nose",
+   "a dog licking its lips",
+   "a dog flicking its tongue over its nose"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with its mouth closed",
+   "a dog panting with its tongue hanging out"
+  ],
+  "ignore": [
+   "Dogs sticking out the tongue",
+   "Calming signals (dog behavior)",
+   "Dogs panting",
+   "Dogs eating",
+   "Dogs licking people"
+  ]
+ },
+ "teeth": {
+  "cats": [
+   "Dogs snarling",
+   "Aggression in dogs"
+  ],
+  "pos": [
+   "a photo of a dog snarling and baring its teeth",
+   "an aggressive dog showing its teeth",
+   "a growling dog with bared teeth"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a friendly dog",
+   "a dog yawning",
+   "a dog panting with its tongue out"
+  ],
+  "ignore": [
+   "Dogs biting",
+   "Dogs barking",
+   "Playing dogs",
+   "Yawning dogs"
+  ]
+ },
+ "bark": {
+  "cats": [
+   "Dogs barking",
+   "Dogs howling"
+  ],
+  "pos": [
+   "a photo of a dog barking",
+   "a barking dog with its mouth open",
+   "a dog howling"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a quiet dog with its mouth closed",
+   "a dog yawning",
+   "a dog panting with its tongue out"
+  ],
+  "ignore": [
+   "Aggression in dogs",
+   "Dogs snarling",
+   "Dogs biting"
+  ]
+ },
+ "side_eye": {
+  "cats": [
+   "Dogs showing side-eye"
+  ],
+  "pos": [
+   "a photo of a dog giving side-eye",
+   "a dog showing the whites of its eyes",
+   "a dog looking sideways with whale eye"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog looking at the camera",
+   "a dog with its eyes closed"
+  ],
+  "ignore": [
+   "Calming signals (dog behavior)",
+   "Sad-looking dogs",
+   "Dogs looking back",
+   "Dogs turning away"
+  ]
+ },
+ "eyes_closed": {
+  "cats": [
+   "Sleeping dogs"
+  ],
+  "pos": [
+   "a photo of a sleeping dog",
+   "a dog with its eyes closed",
+   "a dog asleep"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with its eyes open",
+   "an alert dog looking at the camera"
+  ],
+  "ignore": [
+   "Curled up dogs",
+   "Supine dogs",
+   "Lying dogs (sideways)",
+   "Prone dogs (head on ground)",
+   "Yawning dogs"
+  ]
+ },
+ "look_at_you": {
+  "cats": [
+   "Dogs looking at viewer"
+  ],
+  "pos": [
+   "a photo of a dog looking straight at the camera",
+   "a dog staring at the viewer",
+   "a dog making eye contact with the camera"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog looking away",
+   "a dog seen from the side",
+   "a sleeping dog"
+  ],
+  "ignore": [
+   "Dogs tilting head",
+   "Happy-looking dogs",
+   "Sad-looking dogs",
+   "Attentive dogs",
+   "Dogs sticking out the tongue",
+   "Dogs panting",
+   "Sitting dogs",
+   "Standing dogs",
+   "Dogs wearing clothes",
+   "Curious dogs",
+   "Begging dogs",
+   "Dogs sitting pretty",
+   "Sphinxing dogs",
+   "Dogs waiting",
+   "Dogs looking up",
+   "Dog handshakes"
+  ]
+ },
+ "look_up": {
+  "cats": [
+   "Dogs looking up"
+  ],
+  "pos": [
+   "a photo of a dog looking up",
+   "a dog gazing upwards",
+   "a dog looking up at its owner"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog looking down",
+   "a dog looking straight ahead",
+   "a sleeping dog"
+  ],
+  "ignore": [
+   "Begging dogs",
+   "Dogs sitting pretty",
+   "Dogs waiting",
+   "Attentive dogs",
+   "Dogs looking at viewer",
+   "Sitting dogs"
+  ]
+ },
+ "head_tilt": {
+  "cats": [
+   "Dogs tilting head"
+  ],
+  "pos": [
+   "a photo of a dog tilting its head",
+   "a dog with its head tilted to one side",
+   "a curious dog cocking its head"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog holding its head straight",
+   "a dog looking at the camera"
+  ],
+  "ignore": [
+   "Curious dogs"
+  ]
+ },
+ "play_bow": {
+  "cats": [
+   "Dogs bowing to initiate play"
+  ],
+  "pos": [
+   "a photo of a dog doing a play bow",
+   "a dog with its front legs down and rear end up",
+   "a dog bowing to invite play"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing",
+   "a dog lying down",
+   "a dog stretching"
+  ],
+  "ignore": [
+   "Stretching dogs",
+   "Playing dogs"
+  ]
+ },
+ "belly_up": {
+  "cats": [
+   "Supine dogs"
+  ],
+  "pos": [
+   "a photo of a dog lying on its back",
+   "a dog belly up with its paws in the air",
+   "a dog rolled over on its back"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog lying on its stomach",
+   "a dog standing",
+   "a dog sitting"
+  ],
+  "ignore": [
+   "Dogs rolling",
+   "Sleeping dogs"
+  ]
+ },
+ "curled": {
+  "cats": [
+   "Curled up dogs"
+  ],
+  "pos": [
+   "a photo of a dog curled up in a ball",
+   "a dog sleeping curled up",
+   "a curled up dog"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog stretched out",
+   "a dog standing",
+   "a dog sitting"
+  ],
+  "ignore": [
+   "Sleeping dogs"
+  ]
+ },
+ "chin_down": {
+  "cats": [
+   "Prone dogs (head on ground)"
+  ],
+  "pos": [
+   "a photo of a dog lying down with its chin on the floor",
+   "a dog lying flat with its head on the ground",
+   "a bored dog resting its head on the floor"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog lying down with its head up",
+   "a dog standing",
+   "a dog sitting"
+  ],
+  "ignore": [
+   "Sleeping dogs",
+   "Sad-looking dogs",
+   "Lying dogs (sideways)",
+   "Curled up dogs"
+  ]
+ },
+ "sphinx": {
+  "cats": [
+   "Sphinxing dogs"
+  ],
+  "pos": [
+   "a photo of a dog lying down with its head up",
+   "a dog lying on its belly like a sphinx",
+   "a dog lying down and looking ahead"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing",
+   "a dog sitting",
+   "a dog sleeping with its head down"
+  ],
+  "ignore": [
+   "Dogs waiting",
+   "Attentive dogs",
+   "Dogs looking at viewer",
+   "Dogs with balls",
+   "Dogs chewing",
+   "Dogs panting",
+   "Dogs sticking out the tongue",
+   "Dogs wearing clothes",
+   "Dogs carrying toys",
+   "Dogs tilting head",
+   "Happy-looking dogs"
+  ]
+ },
+ "side_lying": {
+  "cats": [
+   "Lying dogs (sideways)"
+  ],
+  "pos": [
+   "a photo of a dog lying on its side",
+   "a dog stretched out on its side",
+   "a dog flopped on its side"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing",
+   "a dog sitting",
+   "a dog lying on its belly with its head up"
+  ],
+  "ignore": [
+   "Sleeping dogs",
+   "Supine dogs"
+  ]
+ },
+ "sitting": {
+  "cats": [
+   "Sitting dogs",
+   "Dogs sitting pretty"
+  ],
+  "pos": [
+   "a photo of a dog sitting",
+   "a sitting dog",
+   "a dog sitting on the ground"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing",
+   "a dog lying down",
+   "a dog running"
+  ],
+  "ignore": [
+   "Dogs looking at viewer",
+   "Dogs looking up",
+   "Dogs tilting head",
+   "Dogs waiting",
+   "Attentive dogs",
+   "Begging dogs",
+   "Dog handshakes",
+   "Dogs wearing clothes",
+   "Happy-looking dogs",
+   "Sad-looking dogs",
+   "Dogs panting",
+   "Dogs sticking out the tongue",
+   "Yawning dogs",
+   "Dogs licking lips",
+   "Curious dogs",
+   "Dogs showing side-eye",
+   "Dogs barking",
+   "Dogs howling",
+   "Dogs looking back",
+   "Calming signals (dog behavior)",
+   "Dogs turning away"
+  ]
+ },
+ "standing": {
+  "cats": [
+   "Standing dogs"
+  ],
+  "pos": [
+   "a photo of a dog standing",
+   "a dog standing on four legs",
+   "a standing dog seen from the side"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog sitting",
+   "a dog lying down",
+   "a dog running"
+  ],
+  "ignore": [
+   "Dogs looking at viewer",
+   "Dogs looking up",
+   "Dogs waiting",
+   "Attentive dogs",
+   "Dogs wearing clothes",
+   "Dogs panting",
+   "Dogs sticking out the tongue",
+   "Dogs barking",
+   "Dogs looking back",
+   "Dogs pulling on leash",
+   "Dogs sniffing",
+   "Dogs wagging tail",
+   "Curious dogs",
+   "Dogs carrying toys",
+   "Dogs with balls",
+   "Happy-looking dogs",
+   "Dogs howling",
+   "Aggression in dogs",
+   "Dogs tilting head",
+   "Dogs eating",
+   "Dogs fetching",
+   "Playing dogs",
+   "Dogs chewing",
+   "Dogs showing side-eye",
+   "Yawning dogs",
+   "Dogs licking lips",
+   "Dogs snarling",
+   "Sad-looking dogs",
+   "Calming signals (dog behavior)",
+   "Dogs turning away"
+  ]
+ },
+ "running": {
+  "cats": [
+   "Running dogs"
+  ],
+  "pos": [
+   "a photo of a dog running",
+   "a dog running fast",
+   "a dog in full gallop"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing still",
+   "a dog sitting",
+   "a dog lying down"
+  ],
+  "ignore": [
+   "Dogs fetching",
+   "Playing dogs",
+   "Jumping dogs",
+   "Dogs with balls",
+   "Dogs carrying toys"
+  ]
+ },
+ "jumping": {
+  "cats": [
+   "Jumping dogs"
+  ],
+  "pos": [
+   "a photo of a dog jumping",
+   "a dog leaping in the air",
+   "a dog jumping off the ground"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing still",
+   "a dog sitting",
+   "a dog lying down"
+  ],
+  "ignore": [
+   "Dogs fetching",
+   "Playing dogs",
+   "Running dogs",
+   "Dogs with balls",
+   "Dogs jumping up on people",
+   "Dogs standing on rear legs"
+  ]
+ },
+ "hind_legs": {
+  "cats": [
+   "Dogs standing on rear legs",
+   "Dogs jumping up on people",
+   "Dogs sitting pretty",
+   "Begging dogs"
+  ],
+  "pos": [
+   "a photo of a dog standing on its hind legs",
+   "a dog standing up on two legs",
+   "a dog begging on its hind legs",
+   "a dog jumping up on a person"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing on four legs",
+   "a dog sitting",
+   "a dog lying down"
+  ],
+  "ignore": [
+   "Jumping dogs",
+   "Dog handshakes",
+   "Playing dogs"
+  ]
+ },
+ "paw_up": {
+  "cats": [
+   "Dog handshakes"
+  ],
+  "pos": [
+   "a photo of a dog giving its paw",
+   "a dog lifting one front paw",
+   "a dog shaking hands with a person"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with all four paws on the ground",
+   "a dog lying down"
+  ],
+  "ignore": [
+   "Begging dogs",
+   "Dogs sitting pretty"
+  ]
+ },
+ "crouch": {
+  "cats": [
+   "Crouching dogs",
+   "Dogs cowering",
+   "Hiding dogs"
+  ],
+  "pos": [
+   "a photo of a frightened dog cowering",
+   "a scared dog crouching low",
+   "a fearful dog hiding"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a confident happy dog",
+   "a dog standing tall",
+   "a relaxed dog"
+  ],
+  "ignore": [
+   "Sad-looking dogs",
+   "Calming signals (dog behavior)"
+  ]
+ },
+ "stretch": {
+  "cats": [
+   "Stretching dogs"
+  ],
+  "pos": [
+   "a photo of a dog stretching",
+   "a dog stretching its front legs",
+   "a dog doing a big stretch"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog standing",
+   "a dog sitting",
+   "a dog sleeping"
+  ],
+  "ignore": [
+   "Dogs bowing to initiate play",
+   "Yawning dogs"
+  ]
+ },
+ "toy": {
+  "cats": [
+   "Dogs carrying toys",
+   "Dogs with balls",
+   "Dogs fetching"
+  ],
+  "pos": [
+   "a photo of a dog with a toy",
+   "a dog holding a ball in its mouth",
+   "a dog carrying a toy",
+   "a dog playing with a ball"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog with nothing in its mouth",
+   "a dog sleeping"
+  ],
+  "ignore": [
+   "Playing dogs",
+   "Dogs chewing",
+   "Jumping dogs",
+   "Running dogs"
+  ]
+ },
+ "eating": {
+  "cats": [
+   "Dogs eating"
+  ],
+  "pos": [
+   "a photo of a dog eating",
+   "a dog eating from a bowl",
+   "a dog with its food"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog playing",
+   "a dog sleeping"
+  ],
+  "ignore": [
+   "Dogs chewing",
+   "Begging dogs",
+   "Dogs licking lips"
+  ]
+ },
+ "clothes": {
+  "cats": [
+   "Dogs wearing clothes"
+  ],
+  "pos": [
+   "a photo of a dog wearing clothes",
+   "a dog in a sweater",
+   "a dog dressed in a costume",
+   "a dog wearing a coat"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog without clothes",
+   "a dog with a collar"
+  ]
+ },
+ "held": {
+  "cats": [
+   "People holding dogs",
+   "People carrying dogs",
+   "People kissing dogs"
+  ],
+  "pos": [
+   "a photo of a person holding a dog in their arms",
+   "a person hugging a dog",
+   "a dog being carried by a person"
+  ],
+  "neg": [
+   "a photo of a dog",
+   "a dog on the ground",
+   "a dog alone",
+   "a person walking a dog on a leash"
+  ],
+  "ignore": [
+   "Dogs licking people",
+   "Dogs jumping up on people",
+   "Dog handshakes",
+   "Dogs wearing clothes"
+  ]
+ }
+}
